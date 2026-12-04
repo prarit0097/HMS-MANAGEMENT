@@ -1,11 +1,20 @@
 # The Circadian Rhythm Hospital — HMS living project reference
 
-Document version: 1.68.2 | Updated: 21 November 2026, Asia/Calcutta
+Document version: 1.68.3 | Updated: 4 December 2026, Asia/Calcutta
 Repository: https://github.com/prarit0097/HMS-MANAGEMENT
 
 
 
 
+
+
+## Fresh weekly safeguard stop —4 December2026
+
+Authenticated checkpoint2026-12-04T11:34:09UTC: rateLimitsByLimitId.codex.primary duration10080 used98%, remaining2%; secondarynull and no300minute window. Weekly safeguard triggers the project any-applicable-window rule, not a measured fivehour reserve. Prior21November stop and18November visibility hold remain historical. Weekly readings had recovered above10% between stops; this is a fresh low reading, not extension of an active cooldown. No new implementation/review/assignment/application test/VPS access/deployment began; minimal save only. No resetcredit/account/model-bypass tool called or attribution of shared account usage.
+
+Earliest resume2026-12-04T17:04:09UTC (4December10:34:09PM IST), then only all applicable windows available above10% AND fivehour visibility resolved or explicit owner preference change. Weekly recovery may take longer. Repeated low readings must not extend this deadline. Same heartbeat rescheduled330minutes; no duplicate automation or app restart.
+
+Entry19aafb0dcefa46a3d53a268a605fbb43c246439a tree clean. Only HMS.md/plan.md/ledger/USAGE changed; documentation/API/link/whitespace/privatecredential publication checks are verification scope, not application acceptance. Existing CI remains unchecked this turn. Saved probe remains syntax-only/unexecuted/finalsource-review pending at .local/proc_anchor_probe_20261118.py; after all gates first review exact source against document-ingestion-proc-anchor-probe-plan.md, then bounded experiment. No new source/runtime feature, host change or live proof. Existing e7 app and completed checker delivery are not repeated. No owned test/deploy process or new team launched.
 
 ## Fresh weekly safeguard stop —21 November2026
 
