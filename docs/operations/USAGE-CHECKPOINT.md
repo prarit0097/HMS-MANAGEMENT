@@ -1,5 +1,13 @@
 # Usage-aware HMS continuation
 
+## Fresh weekly safeguard stop — 18 December 2026
+
+Authenticated usage at this check exposes rateLimitsByLimitId.codex.primary: windowDurationMins=10080, usedPercent=97, remaining=3%; no 300-minute window was returned. Checkpoint_at_utc=2026-12-18T06:08:56Z; resume_not_before_utc=2026-12-18T11:38:56Z (18 December 5:08:56 PM IST). This is the project weekly safeguard, not a measured five-hour reserve. Weekly quota was verified above 10% on 17 December (76% remaining), so this is a fresh stop. Preserve all earlier stops and the unresolved 18 November five-hour visibility hold. Repeated low readings must not extend this deadline. Resume only after the deadline with all applicable windows above 10% and five-hour visibility restored or explicitly revised by the owner; weekly recovery may take longer.
+
+No implementation, source review, delegation, application test, VPS access or deployment started. Entry 0bb8ed412847d4b077dcc5666b1b6ada34b86e34 was clean. Only HMS.md, plan.md, docs/implementation/ledger.md and docs/operations/USAGE-CHECKPOINT.md change for this minimal save. Documentation/API/link, whitespace and staged credential checks are publication verification only; application acceptance and CI are not newly verified. No reset credits, account/model bypass, new team or owned test/deploy process.
+
+Next after all gates: final exact-source review of the saved ignored .local/proc_anchor_probe_20261118.py against document-ingestion-proc-anchor-probe-plan.md, then the bounded test-only experiment. The probe remains syntax-only and unexecuted. Last full app proof remains e7ab28f on 13 November, with narrow preservation comparison on 18 November; no fresh live attestation. Completed checker/S0/S1/B3 deliveries are not repeated. Documentation-only publication does not restart the app. Update the same heartbeat for 330-minute checks; no duplicate automation.
+
 ## Fresh weekly safeguard stop —4 December2026
 
 Authenticated checkpoint2026-12-04T11:34:09UTC: rateLimitsByLimitId.codex.primary duration10080 used98%, remaining2%; secondarynull and no300minute window. Weekly safeguard triggers the project any-applicable-window rule, not a measured fivehour reserve. Prior21November stop and18November visibility hold remain historical. Weekly readings had recovered above10% between stops; this is a fresh low reading, not extension of an active cooldown. No new implementation/review/assignment/application test/VPS access/deployment began; minimal save only. No resetcredit/account/model-bypass tool called or attribution of shared account usage.
