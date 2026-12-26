@@ -1,5 +1,11 @@
 # Usage-aware HMS continuation
 
+## Proc-anchor source review checkpoint —26 December2026
+
+Authenticated usage during this check: rolling300-minute window78% remaining; weekly10080-minute window86% remaining. The reserve is available; this is not a cooldown checkpoint. Latest published entry was710c276742a0e7ec4be3da75a3b3b7ae8d63c02 with clean tree. GitHub exact-push workflow50237742557 reports success; job logs were not decoded.
+
+The local ignored synthetic probe received coordinator source review and two fail-closed preview checks were corrected. Its new SHA256 is `322c7c0f5f91889a0afdf704d7a4875e896a4cce5634e9b44602f08e3fee6896`. Python3.12 parsed all three source layers. Independent exact-source review remains required. The noninteractive SSH attempt failed `publickey` authentication before the remote command; no probe ran, no app test/host change/deployment occurred. No cooldown was created. Next: independent review and owner-authorized SSH access, then the one-shot bounded probe.
+
 ## Fresh weekly safeguard stop — 18 December 2026
 
 Authenticated usage at this check exposes rateLimitsByLimitId.codex.primary: windowDurationMins=10080, usedPercent=97, remaining=3%; no 300-minute window was returned. Checkpoint_at_utc=2026-12-18T06:08:56Z; resume_not_before_utc=2026-12-18T11:38:56Z (18 December 5:08:56 PM IST). This is the project weekly safeguard, not a measured five-hour reserve. Weekly quota was verified above 10% on 17 December (76% remaining), so this is a fresh stop. Preserve all earlier stops and the unresolved 18 November five-hour visibility hold. Repeated low readings must not extend this deadline. Resume only after the deadline with all applicable windows above 10% and five-hour visibility restored or explicitly revised by the owner; weekly recovery may take longer.

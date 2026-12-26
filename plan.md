@@ -1,5 +1,11 @@
 # Circadian HMS implementation plan
 
+## Current checkpoint — 26 December 2026: proc-anchor probe blocked before execution
+
+The first remaining probe step received a coordinator source review. Two fail-closed issues were corrected in the ignored local test artifact: preview inspection is now inside the fixed-error boundary, and service state is parsed exactly instead of substring-matched. Local SHA256: `322c7c0f5f91889a0afdf704d7a4875e896a4cce5634e9b44602f08e3fee6896`. Python 3.12 syntax parsing passed for all three literal source layers. The probe plan still requires an independent exact-source review before execution.
+
+The only remote attempt stopped at SSH authentication (`Permission denied (publickey)`); no remote command or probe executed. No application tests, host changes or deployment occurred. Current authenticated usage was 78% on the 300-minute window and 86% on the weekly window. Next gates are independent source review, owner-authorized SSH access, then one bounded synthetic run. The result cannot establish a production launcher or ingestion feature.
+
 ## Fresh weekly safeguard stop — 18 December 2026
 
 Authenticated usage at this check exposes rateLimitsByLimitId.codex.primary: windowDurationMins=10080, usedPercent=97, remaining=3%; no 300-minute window was returned. Checkpoint_at_utc=2026-12-18T06:08:56Z; resume_not_before_utc=2026-12-18T11:38:56Z (18 December 5:08:56 PM IST). This is the project weekly safeguard, not a measured five-hour reserve. Weekly quota was verified above 10% on 17 December (76% remaining), so this is a fresh stop. Preserve all earlier stops and the unresolved 18 November five-hour visibility hold. Repeated low readings must not extend this deadline. Resume only after the deadline with all applicable windows above 10% and five-hour visibility restored or explicitly revised by the owner; weekly recovery may take longer.

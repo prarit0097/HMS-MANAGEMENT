@@ -1,5 +1,13 @@
 # SDD ledger — plan: plan.md
 
+## Proc-anchor probe source review and access blocker —26 December2026
+
+Entry commit710c276742a0e7ec4be3da75a3b3b7ae8d63c02 was clean. Exact-commit GitHub push run50237742557 reports success; job logs were not decoded. Authenticated quota during this phase: rolling300-minute78% remaining, weekly10080-minute86%; no cooldown triggered.
+
+Reviewed ignored test-only source `.local/proc_anchor_probe_20261118.py`. Found two fail-closed defects in preview validation: the initial observation was outside the fixed-error handler, and the active-state substring test could accept `activating`. Corrected both locally with exact field parsing, a restricted systemctl environment and fixed error handling. New local artifact SHA256 `322c7c0f5f91889a0afdf704d7a4875e896a4cce5634e9b44602f08e3fee6896`. Python3.12 parsed wrapper/child/second-exec source. Independent exact-source review remains required by the plan.
+
+One noninteractive SSH attempt failed public-key authentication before remote execution. `vps_runs=0`; no host/app state changed; no application tests or deployment occurred. The ignored source is not in Git. Next: independent exact-source review, owner-authorized SSH key access, then the bounded test-only probe. No new live app attestation is claimed.
+
 ## Fresh weekly safeguard stop — 18 December 2026
 
 Authenticated usage at this check exposes rateLimitsByLimitId.codex.primary: windowDurationMins=10080, usedPercent=97, remaining=3%; no 300-minute window was returned. Checkpoint_at_utc=2026-12-18T06:08:56Z; resume_not_before_utc=2026-12-18T11:38:56Z (18 December 5:08:56 PM IST). This is the project weekly safeguard, not a measured five-hour reserve. Weekly quota was verified above 10% on 17 December (76% remaining), so this is a fresh stop. Preserve all earlier stops and the unresolved 18 November five-hour visibility hold. Repeated low readings must not extend this deadline. Resume only after the deadline with all applicable windows above 10% and five-hour visibility restored or explicitly revised by the owner; weekly recovery may take longer.

@@ -1,7 +1,15 @@
 # The Circadian Rhythm Hospital — HMS living project reference
 
-Document version: 1.68.4 | Updated: 18 December 2026, Asia/Calcutta
+Document version: 1.68.5 | Updated: 26 December 2026, Asia/Calcutta
 Repository: https://github.com/prarit0097/HMS-MANAGEMENT
+
+## Proc-anchor feasibility probe — source review checkpoint, 26 December 2026
+
+Authenticated usage during this check showed the 300-minute window at 78% remaining and the 10,080-minute window at 86% remaining. The project reserve is available; no fresh cooldown was created. The latest published documentation commit was `710c276742a0e7ec4be3da75a3b3b7ae8d63c02b`, clean at entry. GitHub reports push workflow run `50237742557` successful for that exact commit; job logs were not decoded.
+
+The ignored, test-only `.local/proc_anchor_probe_20261118.py` was reviewed against its bounded plan. Review found that initial preview inspection occurred outside the fixed-error handler and that an `ActiveState=active` substring check could accept a longer state. Both were corrected locally: exact parsed properties, restricted environment, and fixed failure handling. The reviewed local artifact SHA256 is `322c7c0f5f91889a0afdf704d7a4875e896a4cce5634e9b44602f08e3fee6896`. Python 3.12 parsed the wrapper, fixed child and fixed second-exec source. These are source-review and syntax results only; no application test was run. The independent exact-source review required by the probe plan remains pending.
+
+The bounded remote attempt did not reach the server: existing noninteractive SSH authorization returned `Permission denied (publickey)`. No probe process ran, no VPS state was changed, and no app deployment or fresh live attestation occurred. The ignored source is not published. Next: complete an independent exact-source review and restore owner-authorized SSH key access, then run the one-shot synthetic probe under the existing 30-second timeout and 2-second kill grace. Production launcher, ingestion, security and release gates remain open.
 
 
 
@@ -1643,3 +1651,7 @@ Exacte7CI/root2076PG/check/nodrift,282canonicalfiles/twoworkers/34tablekeyrestor
 ### CHG-0093 —13 November2026 — Save completed S1 at project weekly safeguard
 
 14:11:33UTC rolling19%remaining/weekly10 triggersprojectanywindowrule, NOTfivehourreserve; earliest19:41:33UTC plusallwindows>10. Allspecialistsfinished/helpersclean; checkpointpublication only, no credit/account/modelbypass.
+
+### CHG-0094 —26 December2026 — Review proc-anchor probe and checkpoint access blocker
+
+Two fail-closed preview-check issues were corrected in the ignored local probe; Python3.12 parsed all three layers. Independent exact-source review and owner-authorized SSH access remain pending after publickey denial. No remote execution, application test, host change or deployment; no new live attestation.

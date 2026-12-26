@@ -1,0 +1,36 @@
+{
+  "status": "test-only probe source corrected and coordinator-reviewed; independent review and authorized SSH access remain pending; no remote execution",
+  "checkpoint_at_utc": "2026-12-26T06:43:41Z",
+  "new_cooldown_created": false,
+  "usage_snapshot": {
+    "window_300_minutes_remaining_percent": 78,
+    "window_10080_minutes_remaining_percent": 86
+  },
+  "published_commit_at_entry": "710c276742a0e7ec4be3da75a3b3b7ae8d63c02b",
+  "exact_push_ci": {
+    "run_id": 50237742557,
+    "conclusion": "success",
+    "job_logs_decoded": false
+  },
+  "probe_source": {
+    "path": ".local/proc_anchor_probe_20261118.py",
+    "ignored_local_artifact": true,
+    "sha256": "322c7c0f5f91889a0afdf704d7a4875e896a4cce5634e9b44602f08e3fee6896",
+    "review": "Coordinator reviewed the exact local source and corrected two preview-check failures: raw initial systemctl failure could escape before fixed-error handling; substring active-state matching could accept a longer state. Independent exact-source review remains required by the probe plan.",
+    "syntax": "Python 3.12 parsed the wrapper, fixed child and fixed second-exec source.",
+    "no_probe_execution": true
+  },
+  "remote_attempt": {
+    "result": "noninteractive SSH authorization failed with Permission denied (publickey) before a remote command ran",
+    "vps_probe_runs": 0,
+    "host_or_application_changes": false
+  },
+  "application_tests": 0,
+  "deployment": false,
+  "remaining": [
+    "Complete independent exact-source review of the updated local artifact.",
+    "Restore owner-authorized SSH key access without sharing or scraping credentials.",
+    "Run the one-shot test-only probe under the existing server timeout30s/kill-after2s scope and record actual result and preview preservation.",
+    "Keep production launcher, ingestion, authority, security and release gates open; do not interpret this probe as app acceptance."
+  ]
+}

@@ -22,6 +22,12 @@ This is a feasibility experiment, not RED/GREEN production test or malicious pro
 
 Pre-source security review accepted this bounded experiment; secondexec must require EBADF specifically for both handles (not any error). Source/execution gates remain pending.
 
+## Updated source review checkpoint —26 December2026
+
+Coordinator reviewed the updated ignored local source SHA256 `322c7c0f5f91889a0afdf704d7a4875e896a4cce5634e9b44602f08e3fee6896`. Two preview-check failures were corrected: the initial systemctl observation is now within fixed-error handling, and `ActiveState` is parsed as an exact value rather than matched by substring. The systemctl call uses a restricted environment; the report path does not expose raw service output on failure. Python3.12 parsed the wrapper, fixed child and fixed second-exec source.
+
+The independent exact-source review gate remains open. A noninteractive SSH attempt ended in `Permission denied (publickey)` before remote command execution, so actual-run acceptance remains unchecked and probe run count stays zero. No app/host mutation or deployment occurred. [26 December checkpoint](../operations/document-proc-anchor-probe-checkpoint-2026-12-26.json) records the next steps. Do not run until independent review and owner-authorized SSH access are available.
+
 ## Saved source / visibility hold
 
 18November2026: independent scenario/security scope review accepted the bounded experiment, requiring explicitEBADF for both secondexec handles. Ignored local source saved with finalSHA2561f92c72849e6b05f2fd2078710f8e96e3950b9d7ea66f9df553471acb7744966; allthree literal source layers syntax parsed/compiled only. Final source review is PENDING (agent pending_init interrupted at usage visibility hold), including added fixed preview before/after read-only comparison. No VPS execution/probe result/deployment. Two new authenticated snapshots expose only duration10080 used0 and no300window; pause substantial phases, do not invent fivehour recovery or a new330minute deadline. [Checkpoint](../operations/document-proc-anchor-probe-checkpoint-2026-11-18.json). Resume exactsource review before the test, not repeated design or completed checker.
